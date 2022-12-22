@@ -1,13 +1,13 @@
-- **Recipes**:
+- **Recipes**
   - **[[NBT Inheriting Shaped Recipe]]**
-- **Math**:
+- **Math**
   - **[[Math Parser]]**
     - **[[Math Highlighter]]**
   - **[[Vec3d and Vec3f]]**
-- **Network**:
+- **Network**
   - **[[Distributed Player Packet]]**
-- **NBT**:
+- **NBT**
   - **[[NBT Path]]**
   - **[[NBT Predicate]]**
-- **Text**:
+- **Text**
   - **[[Text Util]]**
