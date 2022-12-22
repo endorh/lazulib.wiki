@@ -1,13 +1,13 @@
 - **Recipes**:
-  - [[**NBT Inheriting Shaped Recipe**]]
+  - **[[NBT Inheriting Shaped Recipe]]**
 - **Math**:
-  - [[**Math Parser**]]
-    - [[**Math Highlighter**]]
-  - [[`Vec3d` and `Vec3f`]]
+  - **[[Math Parser]]**
+    - **[[Math Highlighter]]**
+  - **[[Vec3d and Vec3f]]**
 - **Network**:
-  - [[**Distributed Player Packet**]]
+  - **[[Distributed Player Packet]]**
 - **NBT**:
-  - [[**NBT Path**]]
-  - [[**NBT Predicate**]]
+  - **[[NBT Path]]**
+  - **[[NBT Predicate]]**
 - **Text**:
-  - [[**Text Util**]]
+  - **[[Text Util]]**
