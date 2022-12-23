@@ -2,7 +2,7 @@ Lazulib's `TextUtil` class contains a some useful methods to deal with Minecraft
 
 ## Factory methods
 - `stc` literal text component (equivalent to `Component.literal`, or `new TextComponent` before 1.19)
-- `ttc` translated text component (equivalent to `Component.translatable` or `new TranslatedComponent` before 1.19)
+- `ttc` translated text component (equivalent to `Component.translatable` or `new TranslatableComponent` before 1.19)
 - `optTtc` optional translated text component (empty if the translation is not defined) (useful if you want a diferent placeholder than the translation key)
 - `splitStc` split a string into a `MutableComponentList` on line breaks (useful for tooltips)
 - `splitTtc` separate a translation text component on each line break (can only be done on the client-side, which knows the actual translations)
