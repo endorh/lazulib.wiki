@@ -20,7 +20,7 @@ There are three type of numeric predicates.
 
 ### Literal value
 A literal number value. Only matches that exact number.
-- `{n: 2}` a number equal to 2
+- `{n: 2}` an `n` number equal to 2
 
 ### Comparison symbol
 A number preceded by a comparison operator, between the following:
@@ -32,9 +32,9 @@ A number preceded by a comparison operator, between the following:
 - `!=` not equals
 
 It's recommended to omit the colon between paths and predicates when the predicate starts with an operator symbol.
-- `{n >= 2}` a number greater than or equal to 2
-- `{n != 2}` a number distinct from 2
-- `{n > -0.5}` a number greater than -0.5
+- `{n >= 2}` an `n` number greater than or equal to 2
+- `{n != 2}` an `n` number distinct from 2
+- `{n > -0.5}` an `n` number greater than -0.5
 
 ### Range notation
 A range consists of two numbers between parentheses or brackets, separated by a tilde symbol `~`.
@@ -42,9 +42,9 @@ Brackets denote a closed range, while parentheses an open range (does not includ
 
 It's possible to mix brackets with parentheses to include one side and not the other.
 Spaces are tolerated between elements (except between a sign and its number), but not required.
-- `{n: [0 ~ 10]}` a number between 0 and 10, including 0 and 10
-- `{n: [0 ~ 1)}` a number between 0 and 1, including 0 but not 1
-- `{n: [-1 ~ 1]}` a number between -1 and 1, including -1 and 1
+- `{n: [0 ~ 10]}` an `n` number between 0 and 10, including 0 and 10
+- `{n: [0 ~ 1)}` an `n` number between 0 and 1, including 0 but not 1
+- `{n: [-1 ~ 1]}` an `n` number between -1 and 1, including -1 and 1
 
 ### Number type predicates
 In addition to the above predicate types, all predicate types accept an additional single letter suffix among `BSILFD` (case-insensitive)
@@ -57,24 +57,24 @@ to require the value to have a specific numeric type:
 - `D` Double
 
 The letter must be specified after another predicate:
-- `{n >= 2i}` an Int number greater than or equal to 2
-- `{n: 0b}` a Byte number equal to 0
+- `{n >= 2i}` an `n` Int number greater than or equal to 2
+- `{n: 0b}` an `n` Byte number equal to 0
 
 ## String predicates
 There are two types of string predicates
 
 ### Literal value
 A literal string value between double quotes.
-- `{str: "Steve"}` matches the exact text `Steve` (case-sensitive)
+- `{str: "Steve"}` matches a `str` node with the exact text `Steve` (case-sensitive)
 
 ### Regular Expression
-A tilde preceding a regular expression between double quotes. Uses Java regex.
+A tilde (`~`) preceding a regular expression between double quotes. Uses Java regex.
 
 As with numbers, it's recommended to omit the colon when the predicate starts with an operator symbol.
-- `{str ~ "Steve|Alex"}` matches either `Steve` or `Alex`
-- `{str ~ "Alex.*"}` matches any text that starts with `Alex`
-- `{str ~ ".*Steve.*"}` matches any text that contains `Steve`
-- `{str ~ "Alex #\d+"}` matches any text of the form `Alex #d` where d is any number (one or more digits)
+- `{str ~ "Steve|Alex"}` matches a `str` with either `Steve` or `Alex`
+- `{str ~ "Alex.*"}` matches a `str` with any text that starts with `Alex`
+- `{str ~ ".*Steve.*"}` matches a `str` with any text that contains `Steve`
+- `{str ~ "Alex #\d+"}` matches a `str` with any text of the form `Alex #d` where d is any number (one or more digits)
 
 Keep in mind that, if you're writing these expressions within a JSON string literal, you'll need to escape quotes as `\"` and backslashes as `\\`.
 For example, the last example would be
@@ -85,7 +85,7 @@ For example, the last example would be
 ```
 
 While Java regular expressions do not support recursive subpatterns like PCRE regex, they can be used to match many different types of text.
-You may learn about the syntax of these expressions at their [official documentation](https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html), but whether you're new to them or not, I recommend using [regex101.com](https://regex101.com) to edit these expressions (make sure you set the Regex dialect to "Java 8")
+You may learn about the syntax of these expressions at their [official documentation](https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html), but whether you're new to them or not, I recommend using [regex101.com](https://regex101.com) to design, test or learn about these expressions (make sure you set the Regex dialect to "Java 8")
 
 ## List predicates
 List predicates compare a list to another one, using a given comparison mode.
@@ -101,18 +101,18 @@ The default comparison mode is equality, but a different mode can be specified w
 
 In addition, the elements from the predicate list need not be exact values.
 They can be arbitrary NBT predicates.
-- `{l: ["a", "b", "c"]}` matches a string list with exactly 3 elements, `a`, `b` and `c` in that order
-- `{l: ["a", ~"b+", "c"]}` matches a string list with exactly 3 elements, the first and the last being `a` and `c`, and the second any amount of `b`s
-- `{l ~ ["a", "b"]} matches a string list that contains at least one `a` element or one `b` element
-- `{l > ["a", "b"]} matches a string list that contains one `a` element and one `b` element
-- `{l > ["a", "a"]} matches a string list that contains two `a` elements
-- `{l < ["a", "a", "b", "c"]}` matches only lists that contain only at most two `a` elements, one `b` element and one `c` element, and no other element
-- `{l << ["a", "b"]}` matches a list if its first element is `a` and its second element is `b`
+- `{l: ["a", "b", "c"]}` matches a string list `l` with exactly 3 elements, `a`, `b` and `c` in that order
+- `{l: ["a", ~"b+", "c"]}` matches a string list `l` with exactly 3 elements, the first and the last being `a` and `c`, and the second any amount of `b`s
+- `{l ~ ["a", "b"]} matches a string list `l` that contains at least one `a` element or one `b` element
+- `{l > ["a", "b"]} matches a string list `l` that contains one `a` element and one `b` element
+- `{l > ["a", "a"]} matches a string list `l` that contains two `a` elements
+- `{l < ["a", "a", "b", "c"]}` matches a string list `l` if it contains only at most two `a` elements, one `b` element and one `c` element, and no other element
+- `{l << ["a", "b"]}` matches a string list `l` if its first element is `a` and its second element is `b`
 - `{l[0]: "a", l[1]: "b"}` equivalent to the one above using indexing paths and multiple predicates
-- `{l >> ["y", "z"]}` matches a list if its last elements are `y` and then `z`
+- `{l >> ["y", "z"]}` matches a string list `l` if its last elements are `y` and then `z`
 - `{l[-2]: "y", l[-1]: "z"}` equivalent to the one above using indexing paths and multiple predicates
-- `{l >< ["b", "d"]}` matches a list if it contains a `b` element followed by a `d` element
-- `{l > [>= 2, >= 4]}` matches a number list if it contains one element that is greater than or equal to 2 and another element greater than or equal to 4. In particular, it would not match `[4]` alone, even though it matches both predicates, because each predicate must match a different element
+- `{l >< ["b", "d"]}` matches a string list `l` if it contains a `b` element followed by a `d` element
+- `{l > [>= 2, >= 4]}` matches a number list `l` if it contains one element that is greater than or equal to 2 and another element greater than or equal to 4. In particular, it would not match `[4]` alone, even though it matches both predicates, because each predicate must match a different element
 
 Note that some comparison modes may be extremely inefficient if their subpredicates are expensive to compute.
 For example, the `>` (contains all) comparison mode may need to backtrack to check if predicates match in a different order.
@@ -132,8 +132,8 @@ You may use any [[NBT Path]] as key for a predicate.
 ### Nested predicates
 You may specify a compound predicate as a subpredicate. This can be useful to shorten common paths.
 - `{Fireworks: {Flight >= 3}}` equivalent to the predicate above
-- `{Very.Large.Path: {Shared: "Between", Multiple: "Paths"}}` group common predicates in a compound predicate
-- `{Very.Large.Path.Shared: "Between", Very.Large.Path.Multiple: "Paths"}` equivalent to the predicate above
+- `{Very.Long.Path: {Shared: "Between", Multiple: "Paths"}}` group common predicates in a compound predicate
+- `{Very.Long.Path.Shared: "Between", Very.Long.Path.Multiple: "Paths"}` equivalent to the predicate above
 
 ### Repeated paths
 You may repeat a path to specify multiple predicates for it, which must all match.
