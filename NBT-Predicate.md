@@ -131,7 +131,7 @@ You may repeat a path to specify multiple predicates for it, which must all matc
 
 ### Negated predicates
 You may precede an NBT path with an exclamation symbol `!` to negate its predicate.
-- `{number: [0 ~ 4], !number: (2 ~ 3)}` matches a number within `[0 ~ 2]` or within `[3 ~ 4]`, that is, a number within `[0 ~ 4]` that is not within `(2 ~ 3)`
+- `{number: [0 ~ 4], !number: (2 ~ 3)}` matches a number within `[0 ~ 2]` or within `[3 ~ 4]`
 
 Note that negated predicates do not require the path to exist. If a path doesn't exist then it can't fail the predicate, and thus it will pass the negated predicate. For example, the following two predicates are different:
 - `{!number = 0}` matches any NBT unless it contains a number named `number` that is equal to 0
