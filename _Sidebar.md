@@ -2,7 +2,6 @@
   - **[[NBT Inheriting Shaped Recipe]]**
 - **Math**
   - **[[Math Parser]]**
-  - **[[Vec3d and Vec3f]]**
 - **Network**
   - **[[Packet Types]]**
 - **NBT**
