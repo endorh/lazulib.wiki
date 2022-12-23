@@ -159,6 +159,7 @@ Note that negated predicates do not require the path to exist. If a path doesn't
 Both would match `{number: 1}`, but the first would match `{not: "a number"}`, and the second would not.
 
 ***
+The following section is only relevant for developers.
 
 ## `NBTPredicate` methods
 NBT predicate objects can be created with the static `NBTPredicate.parse(string)` method.
