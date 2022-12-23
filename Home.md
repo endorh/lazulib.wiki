@@ -8,7 +8,7 @@ While most features of this mod are documented in their source code, this wiki a
   - [[Math Parser]]
   - [[Vec3d and Vec3f]]
 - Network
-  - [[Distributed Player Packet]]
+  - [[Player Packets]]
 - NBT
   - [[NBT Path]]
   - [[NBT Predicate]]
