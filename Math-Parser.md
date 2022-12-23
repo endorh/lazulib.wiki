@@ -3,7 +3,7 @@ This expression parser supports custom operator hierarchies, functions and varia
 
 Lazulib defines two built-in expression parser classes:
 - `UnicodeMathDoubleExpressionParser`, uses the "Unicode Math" set of names, functions and operators to evaluate a mathematical expression as a `double` number
-- `UnicodeMathSyntaxHighlightParser`, which evaluates "Unicode Math" expressions into formatted text, which can be used to provide [[syntax highlighting|Math Highlighter]]
+- `UnicodeMathSyntaxHighlightParser`, which evaluates "Unicode Math" expressions into formatted text, which can be used to provide syntax highlighting
 
 ## Unicode Math Format
 Lazulib defines its own format for mathematical expressions, which it refers to as "Unicode Math". This name is purely informal and is not related to Microsoft's "Unicode Nearly Plain-Text Encoding of Mathematics", sometimes also referred as "UnicodeMath", as this one is merely limited to numerical expressions.
@@ -193,3 +193,9 @@ The Unicode Math format defines the following built-in names:
 
 ## Usage
 For usage examples, you may see Lazulib's [tests for `UnicodeMathDoubleExpressionParser`](https://github.com/endorh/lazulib/blob/1.19/src/test/java/endorh/util/math/DoubleExpressionTest.java#L19).
+
+## Syntax Highlighting
+Lazulib provides a special built-in Math Parser, which evaluates expressions into formatted text with syntax highlighting.
+To use it, simply replace the `UnicodeMathDoubleExpressionParser` by `UnicodeMathSyntaxHighlightParser` in your code.
+
+The syntax highlighting can be customized withaa `HighlighterColorTheme`
