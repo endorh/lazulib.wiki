@@ -6,7 +6,6 @@ While most features of this mod are documented in their source code, this wiki a
   - [[NBT Inheriting Shaped Recipe]]
 - Math
   - [[Math Parser]]
-    - [[Math Highlighter]]
   - [[Vec3d and Vec3f]]
 - Network
   - [[Distributed Player Packet]]
