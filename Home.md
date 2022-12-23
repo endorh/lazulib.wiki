@@ -13,5 +13,3 @@ While most features of this mod are documented in their source code, this wiki a
   - [[NBT Predicate]]
 - Text
   - [[Text Util]]
-
-This wiki is a work in progress.
