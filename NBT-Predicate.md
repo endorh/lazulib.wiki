@@ -87,7 +87,7 @@ For example, the last example would be
 While Java regular expressions do not support recursive subpatterns like PCRE regex, they can be used to match many different types of text.
 You may learn about the syntax of these expressions at their [official documentation](https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html), but whether you're new to them or not, I recommend using [regex101.com](https://regex101.com) to design, test or learn about these expressions (make sure you set the Regex dialect to "Java 8")
 
-If your regex predicate is going to be executed very frequently (maybe a mod evaluates it every tick), you may want to learn about how to use possessive and reluctant quantifiers as well as atomic capture groups to improve matching efficiency.
+If your regex predicate is going to be executed very frequently (maybe a mod evaluates it every tick), you may want to learn about how to use *possessive* and *reluctant quantifiers* as well as *atomic capture groups* to improve matching efficiency.
 
 ## List predicates
 List predicates compare a list to another one, using a given comparison mode.
