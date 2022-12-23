@@ -98,7 +98,7 @@ List predicates compare a list to another one, using a given comparison mode.
 
 The default comparison mode is equality, but a different mode can be specified with an operator preceding the list.
 - `=` **Exact match**: All elements must match in order (you may omit the `=`)
-- `~` **Contain any**: The list must at least one of the elements from the predicate list
+- `~` **Contain any**: The list must contain at least one of the elements from the predicate list
 - `>` **Contain all**: The list must contain all of the elements from the predicate list
 - `<` **Subset**: The list must only contain elements from the predicate list
 - `<<` **Starts with**: The list must start with the predicate list
