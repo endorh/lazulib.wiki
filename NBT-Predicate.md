@@ -16,13 +16,13 @@ Multiple predicates within the compound must be separated by commas (`,`). A col
 NBT predicates always allow extra nodes to exist, for example, the compound `{number: 0, text: "", extra: 1}` would also match the previous predicate.
 
 ## Numeric predicates
-There are three type of numeric predicates.
+There are three types of numeric predicates.
 
 ### Literal value
 A literal number value. Only matches that exact number.
 - `{n: 2}` an `n` number equal to 2
 
-### Comparison symbol
+### Comparison predicate
 A number preceded by a comparison operator, between the following:
 - `=` equal to
 - `>` greater than
@@ -36,7 +36,7 @@ It's recommended to omit the colon between paths and predicates when the predica
 - `{n != 2}` an `n` number distinct from 2
 - `{n > -0.5}` an `n` number greater than -0.5
 
-### Range notation
+### Range predicate
 A range consists of two numbers between parentheses or brackets, separated by a tilde symbol `~`.
 Brackets denote a closed range, while parentheses an open range (does not include the limits).
 
@@ -59,6 +59,7 @@ to require the value to have a specific numeric type:
 The letter must be specified after another predicate:
 - `{n >= 2i}` an `n` Int number greater than or equal to 2
 - `{n: 0b}` an `n` Byte number equal to 0
+- `{n: (0 ~ 1)f}` an `n` Float number between 0 and 1 (not including 0 nor 1)
 
 ## String predicates
 There are two types of string predicates
