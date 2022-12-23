@@ -112,6 +112,7 @@ They can be arbitrary NBT predicates.
 - `{l >> ["y", "z"]}` matches a list if its last elements are `y` and then `z`
 - `{l[-2]: "y", l[-1]: "z"}` equivalent to the one above using indexing paths and multiple predicates
 - `{l >< ["b", "d"]}` matches a list if it contains a `b` element followed by a `d` element
+- `{l > [>= 2, >= 4]}` matches a number list if it contains one element that is greater than or equal to 2 and another element greater than or equal to 4. In particular, it would not match `[4]` alone, even though it matches both predicates, because each predicate must match a different element
 
 Note that some comparison modes may be extremely inefficient if their subpredicates are expensive to compute.
 For example, the `>` (contains all) comparison mode may need to backtrack to check if predicates match in a different order.
