@@ -1,6 +1,6 @@
 *TLDR: Just read the examples in each section*
 ***
-NBT predicates describe restrictions on NBT data.
+NBT predicates describe restrictions on NBT data. They are used by special recipes to define complex ingredients with NBT requirements.
 
 There are different types of NBT predicates, for each different [NBT type](https://minecraft.fandom.com/wiki/NBT_format#Data_types).
 - [Numeric predicates](#numeric-predicates)
