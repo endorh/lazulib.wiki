@@ -121,6 +121,7 @@ For example, the `>` (contains all) comparison mode may need to backtrack to che
 
 Also, keep in mind that NBT lists only support a single type for all its elements.
 This restriction also applies to list predicates.
+- `{l: [0l, [1~3], >=4]}` the first predicate enforces numbers of Long type, so the list must either be a Long Array or a List of Long nodes. Matches a Long number list `l` with exactly three elements, the first being 0, the second between 1 and 3 (including 1 or 3), and the third greater than or equal to 4
 
 ## Compound predicates
 If you've read the above sections, you've already seen some compound predicates, as they must be the root of any NBT predicate.
