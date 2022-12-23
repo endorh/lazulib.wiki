@@ -11,7 +11,9 @@ There are different types of NBT predicates, for each different [NBT type](https
 All predicates have a compound predicate as their root, which is simply a set of [[NBT Paths|NBT Path]] mapped to other predicates within braces.
 Multiple predicates within the compound must be separated by commas (`,`). A colon (`:`) is tolerated between paths and predicates, but not required.
 
-`{number: 0, text: ""}`
+`{number: 0, text: ""}` matches any compound that contains a `number` node equal to 0 and a `text` node equals to the empty string.
+
+NBT predicates always allow extra nodes to exist, for example, the compound `{number: 0, text: "", extra: 1}` would also match the previous predicate.
 
 ## Numeric predicates
 There are three type of numeric predicates.
