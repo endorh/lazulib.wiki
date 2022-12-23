@@ -4,7 +4,7 @@
   - **[[Math Parser]]**
   - **[[Vec3d and Vec3f]]**
 - **Network**
-  - **[[Distributed Player Packet]]**
+  - **[[Player Packets]]**
 - **NBT**
   - **[[NBT Path]]**
   - **[[NBT Predicate]]**
