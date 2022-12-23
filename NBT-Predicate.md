@@ -15,6 +15,9 @@ Multiple predicates within the compound must be separated by commas (`,`). A col
 
 NBT predicates always allow extra nodes to exist, for example, the compound `{number: 0, text: "", extra: 1}` would also match the previous predicate.
 
+If you're a mod developer, you may be interested in the following section
+- [`NBTPredicate` methods](#nbtpredicate-methods)
+
 ## Numeric predicates
 There are three types of numeric predicates.
 
@@ -154,3 +157,18 @@ Note that negated predicates do not require the path to exist. If a path doesn't
 - `{number != 0}` matches any NBT that contains a number named `number`, only if it is not equal to 0
 
 Both would match `{number: 1}`, but the first would match `{not: "a number"}`, and the second would not.
+
+## `NBTPredicate` methods
+NBT predicate objects can be created with the static `NBTPredicate.parse(string)` method.
+
+NBT predicate objects support the following operations:
+- `generateValid()` attempts to generate a valid tag that would match this predicate. Note that this can be impossible, as you may easily define contradictory predicates such as `{n = 0, n != 0}`. This method cannot be used as a satisfiability test, it only does a best effort search for a valid pattern, without any backtracking.
+- `test(nbt)` tests this pattern on an NBT value
+- `test(itemStack)` tests this pattern on an item stack's NBT tag, if it has one
+- `test(entity)` tests this pattern on an entity's persistent data NBT tag
+- `isUnique()` whether this predicate only allows one matching value. Unique patterns are handled specially when comparing lists to avoid unnecessary backtracking.
+- `getDisplay()` pretty print
+- `getDisplay(predicateStyle)` pretty print with a given `NBTPredicate.Style`
+- `write(byteBuffer)` serialize to a packet buffer, to send over the network
+
+You may also use the static method `NBTPredicate.read(byteBuffer)` to deserialize a predicate from a packet.
