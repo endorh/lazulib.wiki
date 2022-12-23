@@ -1,4 +1,4 @@
-Lazulib's `TextUtil` class contains a bunch of useful methods to deal with Minecraft's formatted text, that is, `Component` objects.
+Lazulib's `TextUtil` class contains a some useful methods to deal with Minecraft's formatted text, that is, `Component` objects.
 
 ## Factory methods
 - `stc` literal text component (equivalent to `Component.literal`, or `new TextComponent` before 1.19)
