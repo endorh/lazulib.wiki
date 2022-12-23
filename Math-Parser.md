@@ -198,4 +198,4 @@ For usage examples, you may see Lazulib's [tests for `UnicodeMathDoubleExpressio
 Lazulib provides a special built-in Math Parser, which evaluates expressions into formatted text with syntax highlighting.
 To use it, simply replace the `UnicodeMathDoubleExpressionParser` by `UnicodeMathSyntaxHighlightParser` in your code.
 
-The syntax highlighting can be customized withaa `HighlighterColorTheme`
+The syntax highlighting can be customized with a `HighlighterColorTheme`
