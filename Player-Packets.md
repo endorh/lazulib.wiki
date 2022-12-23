@@ -68,7 +68,8 @@ For an example, you may see how Aerobatic Elytra registers [its packets](https:/
 @EventBusSubscriber(bus = Bus.FORGE)
 public class NetworkHandler {
    protected static final String PROTOCOL_VERSION = "1";
-   protected static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(new ResourceLocation("mymodid:my-channel-id"),
+   protected static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
+     new ResourceLocation("mymodid:my-channel-id"),
      () -> PROTOCOL_VERSION,
      PROTOCOL_VERSION::equals,
      PROTOCOL_VERSION::equals);
