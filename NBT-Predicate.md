@@ -101,7 +101,17 @@ The default comparison mode is equality, but a different mode can be specified w
 
 In addition, the elements from the predicate list need not be exact values.
 They can be arbitrary NBT predicates.
-- `{l: ["a", "b", "c"]}` matches a string list with exactly 
+- `{l: ["a", "b", "c"]}` matches a string list with exactly 3 elements, `a`, `b` and `c` in that order
+- `{l: ["a", ~"b+", "c"]}` matches a string list with exactly 3 elements, the first and the last being `a` and `c`, and the second any amount of `b`s
+- `{l ~ ["a", "b"]} matches a string list that contains at least one `a` element or one `b` element
+- `{l > ["a", "b"]} matches a string list that contains one `a` element and one `b` element
+- `{l > ["a", "a"]} matches a string list that contains two `a` elements
+- `{l < ["a", "a", "b", "c"]}` matches only lists that contain only at most two `a` elements, one `b` element and one `c` element, and no other element
+- `{l << ["a", "b"]}` matches a list if its first element is `a` and its second element is `b`
+- `{l[0]: "a", l[1]: "b"}` equivalent to the one above using indexing paths and multiple predicates
+- `{l >> ["y", "z"]}` matches a list if its last elements are `y` and then `z`
+- `{l[-2]: "y", l[-1]: "z"}` equivalent to the one above using indexing paths and multiple predicates
+- `{l >< ["b", "d"]}` matches a list if it contains a `b` element followed by a `d` element
 
 Note that some comparison modes may be extremely inefficient if their subpredicates are expensive to compute.
 For example, the `>` (contains all) comparison mode may need to backtrack to check if predicates match in a different order.
