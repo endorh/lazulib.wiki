@@ -109,9 +109,9 @@ In addition, the elements from the predicate list need not be exact values.
 They can be arbitrary NBT predicates.
 - `{l: ["a", "b", "c"]}` matches a string list `l` with exactly 3 elements, `a`, `b` and `c` in that order
 - `{l: ["a", ~"b+", "c"]}` matches a string list `l` with exactly 3 elements, the first and the last being `a` and `c`, and the second any amount of `b`s
-- `{l ~ ["a", "b"]} matches a string list `l` that contains at least one `a` element or one `b` element
-- `{l > ["a", "b"]} matches a string list `l` that contains one `a` element and one `b` element
-- `{l > ["a", "a"]} matches a string list `l` that contains two `a` elements
+- `{l ~ ["a", "b"]}` matches a string list `l` that contains at least one `a` element or one `b` element
+- `{l > ["a", "b"]}` matches a string list `l` that contains one `a` element and one `b` element
+- `{l > ["a", "a"]}` matches a string list `l` that contains two `a` elements
 - `{l < ["a", "a", "b", "c"]}` matches a string list `l` if it contains only at most two `a` elements, one `b` element and one `c` element, and no other element
 - `{l << ["a", "b"]}` matches a string list `l` if its first element is `a` and its second element is `b`
 - `{l[0]: "a", l[1]: "b"}` equivalent to the one above using indexing paths and multiple predicates
