@@ -6,7 +6,7 @@ Lazulib defines two built-in expression parser classes:
 - `UnicodeMathSyntaxHighlightParser`, which evaluates "Unicode Math" expressions into formatted text, which can be used to provide syntax highlighting
 
 ## Unicode Math Format
-Lazulib defines its own format for mathematical expressions, which it refers to as "Unicode Math". This name is purely informal and is not related to Microsoft's "Unicode Nearly Plain-Text Encoding of Mathematics", sometimes also referred as "UnicodeMath", as this one is merely limited to numerical expressions.
+Lazulib defines its own format for mathematical expressions, which it refers to as "Unicode Math". This name is purely informal and is not related to Microsoft's "Unicode Nearly Plain-Text Encoding of Mathematics", sometimes also referred as "UnicodeMath", as the mod's one is merely limited to numerical expressions.
 
 The format is best documented by the [source code](https://github.com/endorh/lazulib/blob/1.19/src/main/java/endorh/util/math/MathParser.java#L109) that declares it.
 
