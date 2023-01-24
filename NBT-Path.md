@@ -1,7 +1,7 @@
 Lazulib provides a basic `NBTPath` implementation, with similar utilities as classic IO paths.
 They can be used to easily traverse NBT elements, optionally creating intermediate paths if they don't exist.
 
-NBT paths are used by [[NBT Predicates]], which are useful for recipe arguments.
+NBT paths are used by [[NBT Predicate]], which are useful for recipe arguments.
 
 ## Path nodes
 There are two types of NBT path nodes, name nodes and list index nodes.
