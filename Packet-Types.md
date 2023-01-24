@@ -1,3 +1,6 @@
+> **Warning**:
+> When (or if) this mod gets ported to Fabric, this API is likely to be entirely redesigned.
+
 Lazulib provides some useful base classes to create packets.
 - [`ClientPlayerPacket`](#clientplayerpacket)
 - [`ServerPlayerPacket`](#serverplayerpacket)
