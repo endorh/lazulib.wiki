@@ -1,4 +1,4 @@
-Custom recipe type with id `lazulib:nbt_inheriting_shaped_recipe`, based on [`crafting_shaped`](https://minecraft.fandom.com/wiki/Recipe#crafting_shaped), with support to set and/or inheriting NBT data.
+Custom recipe type with id `lazulib:nbt_inheriting_shaped_recipe`, based on [`crafting_shaped`](https://minecraft.wiki/w/Recipe#crafting_shaped), with support to set and/or inheriting NBT data.
 
 ## Inheriting NBT
 The ingredient declaration is identical to `crafting_shaped`, except that uppercase letters in the pattern denote NBT source ingredients, while lowercase don't.
