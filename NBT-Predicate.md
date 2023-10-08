@@ -2,7 +2,7 @@
 ***
 NBT predicates describe restrictions on NBT data. They are used by special recipes to define complex ingredients with NBT requirements.
 
-There are different types of NBT predicates, for each different [NBT type](https://minecraft.fandom.com/wiki/NBT_format#Data_types).
+There are different types of NBT predicates, for each different [NBT type](https://minecraft.wiki/w/NBT_format#Data_types).
 - [Numeric predicates](#numeric-predicates)
 - [String predicates](#string-predicates)
 - [List predicates](#list-predicates)
